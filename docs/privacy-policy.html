@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy – SottoSoglia</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg: #ffffff;
+      --surface: #f5f5f5;
+      --border: #e0e0e0;
+      --text: #1a1a1a;
+      --muted: #6b6b6b;
+      --accent: #2563eb;
+      --accent-light: #eff6ff;
+      --radius: 10px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f0f0f;
+        --surface: #1a1a1a;
+        --border: #2e2e2e;
+        --text: #f0f0f0;
+        --muted: #a0a0a0;
+        --accent: #60a5fa;
+        --accent-light: #1e3a5f;
+      }
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      font-size: 16px;
+    }
+
+    header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 24px 16px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 1.6rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    header p {
+      color: var(--muted);
+      font-size: 0.875rem;
+      margin-top: 4px;
+    }
+
+    .lang-switch {
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+      margin-top: 16px;
+    }
+
+    .lang-btn {
+      padding: 6px 18px;
+      border-radius: 20px;
+      border: 1.5px solid var(--border);
+      background: transparent;
+      color: var(--muted);
+      font-size: 0.875rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .lang-btn.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+
+    main {
+      max-width: 740px;
+      margin: 0 auto;
+      padding: 40px 20px 80px;
+    }
+
+    .lang-content { display: none; }
+    .lang-content.active { display: block; }
+
+    section {
+      margin-bottom: 40px;
+    }
+
+    h2 {
+      font-size: 1.1rem;
+      font-weight: 700;
+      margin-bottom: 12px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    h2 .num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      background: var(--accent-light);
+      color: var(--accent);
+      font-size: 0.8rem;
+      font-weight: 700;
+      margin-right: 10px;
+    }
+
+    p { margin-bottom: 10px; }
+    p:last-child { margin-bottom: 0; }
+
+    ul {
+      padding-left: 20px;
+      margin-bottom: 10px;
+    }
+
+    li { margin-bottom: 6px; }
+
+    .highlight-box {
+      background: var(--accent-light);
+      border-left: 4px solid var(--accent);
+      border-radius: 0 var(--radius) var(--radius) 0;
+      padding: 14px 16px;
+      margin-bottom: 16px;
+    }
+
+    .highlight-box p { margin: 0; font-size: 0.9375rem; }
+
+    .placeholder {
+      background: #fef9c3;
+      color: #713f12;
+      border-radius: 4px;
+      padding: 1px 6px;
+      font-weight: 600;
+      font-size: 0.875rem;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      .placeholder {
+        background: #422006;
+        color: #fde68a;
+      }
+    }
+
+    .contact-block {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px 20px;
+    }
+
+    .contact-block p { margin-bottom: 4px; }
+
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    footer {
+      text-align: center;
+      padding: 24px;
+      color: var(--muted);
+      font-size: 0.8125rem;
+      border-top: 1px solid var(--border);
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>SottoSoglia</h1>
+  <p id="header-subtitle">Privacy Policy</p>
+  <div class="lang-switch">
+    <button class="lang-btn active" onclick="setLang('it')">🇮🇹 Italiano</button>
+    <button class="lang-btn" onclick="setLang('en')">🇬🇧 English</button>
+  </div>
+</header>
+
+<main>
+
+  <!-- ═══════════════════════════════════════════
+       ITALIANO
+  ════════════════════════════════════════════ -->
+  <div id="lang-it" class="lang-content active">
+
+    <section>
+      <div class="highlight-box">
+        <p>SottoSoglia è progettata con la tua privacy al centro. <strong>Tutti i dati restano esclusivamente sul tuo dispositivo</strong>: nessuna raccolta di dati personali, nessun tracciamento, nessuna pubblicità.</p>
+      </div>
+      <p style="color: var(--muted); font-size: 0.875rem;">Data di entrata in vigore: 7 aprile 2026 &nbsp;·&nbsp; Versione app: 1.0.0</p>
+    </section>
+
+    <section>
+      <h2><span class="num">1</span>Titolare del trattamento</h2>
+      <div class="contact-block">
+        <p><strong>Nome:</strong> <span class="placeholder">[NOME SVILUPPATORE / RAGIONE SOCIALE]</span></p>
+        <p><strong>Paese:</strong> <span class="placeholder">[PAESE DI RESIDENZA]</span></p>
+        <p><strong>Email:</strong> <a href="mailto:[EMAIL DI CONTATTO]"><span class="placeholder">[EMAIL DI CONTATTO]</span></a></p>
+        <p><strong>Sito:</strong> <a href="[SITO WEB O URL SUPPORTO]" target="_blank"><span class="placeholder">[SITO WEB O URL SUPPORTO]</span></a></p>
+      </div>
+    </section>
+
+    <section>
+      <h2><span class="num">2</span>Dati raccolti e archiviati</h2>
+      <p>SottoSoglia salva i seguenti dati <strong>localmente sul dispositivo</strong> dell'utente, tramite un database SQLite. Questi dati non vengono mai trasmessi a server esterni.</p>
+      <p><strong>Registrazioni di spese:</strong></p>
+      <ul>
+        <li>Importo (numerico, in centesimi)</li>
+        <li>Descrizione (testo libero, opzionale)</li>
+        <li>Tag (categoria personalizzata)</li>
+        <li>Metodo di pagamento (contanti, carta, bonifico, altro)</li>
+        <li>Flag ricorrente / esclusa dal totale</li>
+        <li>Mese di riferimento e data di creazione</li>
+        <li>Identificativo univoco (UUID)</li>
+      </ul>
+      <p><strong>Impostazioni:</strong></p>
+      <ul>
+        <li>Soglia mensile (importo budget)</li>
+        <li>Preferenza tema (automatico / chiaro / scuro)</li>
+        <li>Stato di sblocco della versione completa</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2><span class="num">3</span>Dati NON raccolti</h2>
+      <p>SottoSoglia <strong>non raccoglie e non ha accesso</strong> a nessuno dei seguenti dati:</p>
+      <ul>
+        <li>Nome, cognome, indirizzo o altri dati anagrafici</li>
+        <li>Posizione geografica (GPS)</li>
+        <li>Rubrica, contatti o comunicazioni</li>
+        <li>Fotocamera o microfono</li>
+        <li>Dati sanitari o biometrici</li>
+        <li>Identificatori pubblicitari</li>
+        <li>Dati di utilizzo o analytics</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2><span class="num">4</span>Finalità del trattamento</h2>
+      <p>I dati archiviati localmente sono utilizzati esclusivamente per:</p>
+      <ul>
+        <li>Mostrare e gestire le spese mensili dell'utente all'interno dell'app</li>
+        <li>Calcolare il totale rispetto alla soglia mensile impostata</li>
+        <li>Consentire l'esportazione e l'importazione dei dati in formato CSV</li>
+        <li>Ricordare le preferenze di tema e le impostazioni dell'app</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2><span class="num">5</span>Servizi di terze parti</h2>
+      <p>L'unica integrazione con servizi esterni riguarda gli <strong>acquisti in-app</strong>, gestiti dalle piattaforme native dei rispettivi store:</p>
+      <ul>
+        <li><strong>Apple App Store</strong> (iOS) — per l'acquisto una tantum di "SottoSoglia Completo". I dati di pagamento sono trattati da Apple. Consulta la <a href="https://www.apple.com/legal/privacy/it-ww/" target="_blank">Privacy Policy di Apple</a>.</li>
+        <li><strong>Google Play Store</strong> (Android) — per l'acquisto una tantum di "SottoSoglia Completo". I dati di pagamento sono trattati da Google. Consulta la <a href="https://policies.google.com/privacy?hl=it" target="_blank">Privacy Policy di Google</a>.</li>
+      </ul>
+      <p>Non vengono utilizzati SDK di analytics, tracciamento, crash reporting o pubblicità di alcun tipo.</p>
+    </section>
+
+    <section>
+      <h2><span class="num">6</span>Permessi richiesti</h2>
+      <ul>
+        <li><strong>Accesso ai file</strong> — necessario solo per la funzione di importazione/esportazione CSV (versione completa)</li>
+        <li><strong>Acquisti in-app</strong> — per processare l'acquisto della versione completa tramite lo store</li>
+      </ul>
+      <p>Non vengono richiesti permessi per posizione, fotocamera, microfono, contatti o notifiche.</p>
+    </section>
+
+    <section>
+      <h2><span class="num">7</span>Diritti dell'utente (GDPR)</h2>
+      <p>In quanto utente hai il pieno controllo sui tuoi dati:</p>
+      <ul>
+        <li><strong>Accesso:</strong> tutti i dati sono visibili direttamente nell'app</li>
+        <li><strong>Rettifica:</strong> puoi modificare o eliminare qualsiasi spesa</li>
+        <li><strong>Portabilità:</strong> puoi esportare tutti i dati in formato CSV (versione completa)</li>
+        <li><strong>Cancellazione:</strong> disinstallare l'app elimina permanentemente tutti i dati dal dispositivo</li>
+      </ul>
+      <p>Per richieste relative ai tuoi diritti, contattaci all'indirizzo: <a href="mailto:[EMAIL DI CONTATTO]"><span class="placeholder">[EMAIL DI CONTATTO]</span></a></p>
+    </section>
+
+    <section>
+      <h2><span class="num">8</span>Minori</h2>
+      <p>SottoSoglia non è destinata a minori di 13 anni. Non raccogliamo consapevolmente dati da minori. Se sei il genitore o tutore di un minore che ha utilizzato l'app, contattaci e provvederemo alla rimozione di eventuali dati.</p>
+    </section>
+
+    <section>
+      <h2><span class="num">9</span>Modifiche alla Privacy Policy</h2>
+      <p>Potremmo aggiornare questa Privacy Policy in futuro. In caso di modifiche sostanziali, provvederemo a informare gli utenti tramite un aggiornamento dell'app o una nota in questa pagina. Continuando a utilizzare SottoSoglia dopo la pubblicazione delle modifiche, l'utente accetta la nuova versione della policy.</p>
+    </section>
+
+    <section>
+      <h2><span class="num">10</span>Contatti</h2>
+      <div class="contact-block">
+        <p>Per qualsiasi domanda relativa alla privacy, scrivi a:</p>
+        <p style="margin-top: 8px;"><a href="mailto:[EMAIL DI CONTATTO]"><span class="placeholder">[EMAIL DI CONTATTO]</span></a></p>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- ═══════════════════════════════════════════
+       ENGLISH
+  ════════════════════════════════════════════ -->
+  <div id="lang-en" class="lang-content">
+
+    <section>
+      <div class="highlight-box">
+        <p>SottoSoglia is built with your privacy in mind. <strong>All data stays exclusively on your device</strong>: no personal data collection, no tracking, no advertising.</p>
+      </div>
+      <p style="color: var(--muted); font-size: 0.875rem;">Effective date: April 7, 2026 &nbsp;·&nbsp; App version: 1.0.0</p>
+    </section>
+
+    <section>
+      <h2><span class="num">1</span>Data Controller</h2>
+      <div class="contact-block">
+        <p><strong>Name:</strong> <span class="placeholder">[DEVELOPER NAME / COMPANY NAME]</span></p>
+        <p><strong>Country:</strong> <span class="placeholder">[COUNTRY OF RESIDENCE]</span></p>
+        <p><strong>Email:</strong> <a href="mailto:[EMAIL ADDRESS]"><span class="placeholder">[EMAIL ADDRESS]</span></a></p>
+        <p><strong>Website:</strong> <a href="[WEBSITE OR SUPPORT URL]" target="_blank"><span class="placeholder">[WEBSITE OR SUPPORT URL]</span></a></p>
+      </div>
+    </section>
+
+    <section>
+      <h2><span class="num">2</span>Data collected and stored</h2>
+      <p>SottoSoglia saves the following data <strong>locally on your device</strong> using a SQLite database. This data is never transmitted to external servers.</p>
+      <p><strong>Expense records:</strong></p>
+      <ul>
+        <li>Amount (numeric, in cents)</li>
+        <li>Description (free text, optional)</li>
+        <li>Tag (custom category)</li>
+        <li>Payment method (cash, card, bank transfer, other)</li>
+        <li>Recurring / excluded from total flags</li>
+        <li>Reference month and creation date</li>
+        <li>Unique identifier (UUID)</li>
+      </ul>
+      <p><strong>Settings:</strong></p>
+      <ul>
+        <li>Monthly threshold (budget amount)</li>
+        <li>Theme preference (automatic / light / dark)</li>
+        <li>Full version unlock status</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2><span class="num">3</span>Data NOT collected</h2>
+      <p>SottoSoglia <strong>does not collect and has no access</strong> to any of the following:</p>
+      <ul>
+        <li>Name, address or other personal identifiers</li>
+        <li>Geographic location (GPS)</li>
+        <li>Contacts, address book or communications</li>
+        <li>Camera or microphone</li>
+        <li>Health or biometric data</li>
+        <li>Advertising identifiers</li>
+        <li>Usage data or analytics</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2><span class="num">4</span>Purpose of processing</h2>
+      <p>Locally stored data is used exclusively to:</p>
+      <ul>
+        <li>Display and manage the user's monthly expenses within the app</li>
+        <li>Calculate the total against the set monthly threshold</li>
+        <li>Enable CSV data export and import</li>
+        <li>Remember theme preferences and app settings</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2><span class="num">5</span>Third-party services</h2>
+      <p>The only integration with external services relates to <strong>in-app purchases</strong>, handled by the native payment platforms of each store:</p>
+      <ul>
+        <li><strong>Apple App Store</strong> (iOS) — for the one-time purchase of "SottoSoglia Full". Payment data is processed by Apple. See <a href="https://www.apple.com/legal/privacy/en-ww/" target="_blank">Apple's Privacy Policy</a>.</li>
+        <li><strong>Google Play Store</strong> (Android) — for the one-time purchase of "SottoSoglia Full". Payment data is processed by Google. See <a href="https://policies.google.com/privacy" target="_blank">Google's Privacy Policy</a>.</li>
+      </ul>
+      <p>No analytics, tracking, crash reporting, or advertising SDKs of any kind are used.</p>
+    </section>
+
+    <section>
+      <h2><span class="num">6</span>Permissions requested</h2>
+      <ul>
+        <li><strong>File access</strong> — required only for the CSV import/export feature (full version)</li>
+        <li><strong>In-app purchases</strong> — to process the full version purchase through the store</li>
+      </ul>
+      <p>No permissions are requested for location, camera, microphone, contacts, or notifications.</p>
+    </section>
+
+    <section>
+      <h2><span class="num">7</span>Your rights (GDPR)</h2>
+      <p>As a user, you have full control over your data:</p>
+      <ul>
+        <li><strong>Access:</strong> all data is visible directly in the app</li>
+        <li><strong>Rectification:</strong> you can edit or delete any expense</li>
+        <li><strong>Portability:</strong> you can export all data as a CSV file (full version)</li>
+        <li><strong>Deletion:</strong> uninstalling the app permanently deletes all data from your device</li>
+      </ul>
+      <p>For requests related to your rights, contact us at: <a href="mailto:[EMAIL ADDRESS]"><span class="placeholder">[EMAIL ADDRESS]</span></a></p>
+    </section>
+
+    <section>
+      <h2><span class="num">8</span>Children</h2>
+      <p>SottoSoglia is not intended for children under 13. We do not knowingly collect data from children. If you are the parent or guardian of a minor who has used the app, please contact us and we will ensure any data is removed.</p>
+    </section>
+
+    <section>
+      <h2><span class="num">9</span>Changes to this Privacy Policy</h2>
+      <p>We may update this Privacy Policy in the future. If significant changes are made, we will notify users through an app update or a notice on this page. By continuing to use SottoSoglia after changes are published, you accept the updated policy.</p>
+    </section>
+
+    <section>
+      <h2><span class="num">10</span>Contact</h2>
+      <div class="contact-block">
+        <p>For any privacy-related questions, please write to:</p>
+        <p style="margin-top: 8px;"><a href="mailto:[EMAIL ADDRESS]"><span class="placeholder">[EMAIL ADDRESS]</span></a></p>
+      </div>
+    </section>
+
+  </div>
+
+</main>
+
+<footer>
+  <p>SottoSoglia · <span class="placeholder">[NOME SVILUPPATORE / RAGIONE SOCIALE]</span> · <span id="footer-year"></span></p>
+</footer>
+
+<script>
+  function setLang(lang) {
+    document.querySelectorAll('.lang-content').forEach(el => el.classList.remove('active'));
+    document.querySelectorAll('.lang-btn').forEach(el => el.classList.remove('active'));
+    document.getElementById('lang-' + lang).classList.add('active');
+    document.querySelector('[onclick="setLang(\'' + lang + '\')"]').classList.add('active');
+    document.documentElement.lang = lang;
+  }
+
+  // Auto-detect browser language on load
+  (function() {
+    const browserLang = navigator.language || navigator.userLanguage || 'it';
+    if (!browserLang.startsWith('it')) {
+      setLang('en');
+    }
+    document.getElementById('footer-year').textContent = new Date().getFullYear();
+  })();
+</script>
+
+</body>
+</html>
